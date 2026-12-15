@@ -13,3 +13,6 @@ html{scroll-behavior:smooth;scroll-padding-top:92px}.nav{transition:height .28s 
 .nav .brand-logo{width:150px;height:42px;object-fit:contain;object-position:right center;}
 footer .brand-logo{width:138px;height:39px;object-fit:contain;object-position:right center;}
 @media(max-width:640px){.nav .brand-logo{width:118px;height:34px}.nav{height:68px}.nav.scrolled{height:62px}footer .brand-logo{width:126px;height:36px}}
+/* Text-only brand treatment per owner request; no logo artwork displayed. */
+.brand-word{display:flex;flex-direction:column;line-height:1.1;min-width:110px}.brand-word b{font-size:22px;font-weight:900;color:#ffc21a}.brand-word small{font:9px Arial,sans-serif;letter-spacing:.28em;color:#e6c76d;margin-top:5px}.nav .brand-word{align-items:flex-start}.nav .brand-word b{font-size:21px}footer .brand-word b{font-size:20px}
+@media(max-width:640px){.nav .brand-word b{font-size:18px}.nav .brand-word small{font-size:8px}}
