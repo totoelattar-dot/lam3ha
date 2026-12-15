@@ -17,3 +17,6 @@ Three candidate styles: cinematic automotive editorial (0.06), polished luxury c
 - **Brand Voice:** Confident, local, helpful. Example: “سيارتك تستحق الأفضل.” / “فخامة الخدمة مش نوع العربية.”
 - **Wordmark & Logo:** Typographic placeholder for the supplied brand name with a simple gold-line monogram; replace with official logo when supplied.
 - **Signature Brand Color:** Warm metallic gold #D6AD55.
+
+## GitHub Pages
+The Pages deploy source is the checked-in `docs/` directory on `main`, kept synchronized with `public/`. Site-local assets use relative paths for the project subpath. Pages URL: `https://totoelattar-dot.github.io/lam3ha/`.
